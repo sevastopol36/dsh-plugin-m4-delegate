@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="M4 delegation routes">
+  <defs>
+    <linearGradient id="dial" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1f6feb"/>
+      <stop offset="1" stop-color="#0b3d91"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#dial)"/>
+  <circle cx="32" cy="30" r="17" fill="none" stroke="#e6edf6" stroke-width="3"/>
+  <path d="M32 30 L32 18" stroke="#e6edf6" stroke-width="3.4" stroke-linecap="round"/>
+  <path d="M32 30 L41 35" stroke="#ffd166" stroke-width="3.4" stroke-linecap="round"/>
+  <circle cx="32" cy="30" r="2.6" fill="#ffd166"/>
+  <text x="32" y="57" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#e6edf6" text-anchor="middle">M4</text>
+</svg>

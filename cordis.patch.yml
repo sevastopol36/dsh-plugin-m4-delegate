@@ -1,0 +1,9 @@
+# dsh-plugin-m4-delegate bundle patch
+#
+# Registers the M4 delegation plugin, which routes delegated work by local time:
+#   - inside 23:00-09:00 (MiniMax Code off-peak, half quota cost) -> MiniMax Code CLI
+#   - otherwise                                                  -> DSH minimax-cn API
+# The model is always MiniMax-M4 and the reasoning depth always max.
+- insert:
+    - id: m4-delegate
+      name: 'dsh-plugin-m4-delegate'

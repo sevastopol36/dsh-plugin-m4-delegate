@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "M4 委派路由",
+    "description": "把任务交给 MiniMax M4 且思考深度固定为 max：23:00-09:00 优惠时段走本机 MiniMax Code CLI（额度半价），其余时段走 DeepSeek Harness 的 minimax-cn 路由。",
+    "detail": "docs/DETAIL.md"
+  }
+}

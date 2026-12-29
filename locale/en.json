@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "M4 delegation routes",
+    "description": "Delegates work to MiniMax M4 with reasoning pinned to max: the local MiniMax Code CLI during its 23:00-09:00 half-quota window, DeepSeek Harness' minimax-cn route at other times.",
+    "detail": "docs/DETAIL.md"
+  }
+}

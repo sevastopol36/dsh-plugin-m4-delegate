@@ -1,0 +1,67 @@
+{
+  "name": "dsh-plugin-m4-delegate",
+  "version": "0.2.0",
+  "description": "Route delegated work to MiniMax M4: the MiniMax Code CLI inside its 23:00-09:00 discounted window, DeepSeek Harness' minimax-cn API otherwise. Model and thinking depth stay fixed.",
+  "type": "module",
+  "main": "lib/index.mjs",
+  "exports": {
+    ".": "./lib/index.mjs",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib/",
+    "locale/*.json",
+    "docs",
+    "test",
+    "icon.svg",
+    "cordis.patch.yml",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE",
+    ".gitignore"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "compatibility": {
+      "verifiedRuntimes": [
+        "0.4.0-rc.1"
+      ]
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "~4.3.0",
+    "@deepseek-ai/dsh-tools": "^0.4.0-rc.1",
+    "@deepseek-ai/schemastery": "~3.21.0"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "minimax",
+    "m4",
+    "delegate",
+    "routing",
+    "plugin"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.19.0",
+    "dsh": "^0.4.0-rc.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sevastopol36/dsh-plugin-m4-delegate.git"
+  },
+  "homepage": "https://github.com/sevastopol36/dsh-plugin-m4-delegate#readme",
+  "bugs": {
+    "url": "https://github.com/sevastopol36/dsh-plugin-m4-delegate/issues"
+  },
+  "devDependencies": {
+    "@deepseek-ai/cordis": "~4.3.0",
+    "@deepseek-ai/dsh-tools": "^0.4.0-rc.1",
+    "@deepseek-ai/schemastery": "~3.21.0"
+  }
+}
